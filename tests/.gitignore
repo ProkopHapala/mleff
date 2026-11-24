@@ -1,0 +1,18 @@
+# generated outputs (inputs belong in inputs/; anything regenerable stays out of git)
+out/
+artifacts/
+fire_study_out/
+__pycache__/
+OUT*
+ERR*
+*.png
+*.npy
+*.npz
+processXYZ.xyz
+processXYZ.fgo
+relaxation.xyz
+trj_*.xyz
+*_relax.xyz
+*_OUTeFF.xyz
+scan.xyz
+scan_init_iconf0.xyz

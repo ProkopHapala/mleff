@@ -9,6 +9,7 @@ __pycache__/
 # Distribution / packaging
 .Python
 build/
+Build/
 develop-eggs/
 dist/
 downloads/
@@ -204,9 +205,13 @@ cython_debug/
 #   can be found at https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
 #   and can be added to the global gitignore or merged into this file. However, if you prefer, you
 #   could uncomment the following to ignore the entire vscode folder
-# .vscode/
+.vscode/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
+
+# Local debug/output artifacts (regenerable; inputs belong under tests/inputs/)
+/debug/
+/artifacts/
 
 # Ruff stuff:
 .ruff_cache/
